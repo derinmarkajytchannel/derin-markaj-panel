@@ -1,0 +1,76 @@
+@font-face{font-family:Rakam;font-weight:800;font-display:swap;src:url(rakam.woff2) format("woff2");unicode-range:U+0-FF,U+2013,U+2014,U+2039,U+203A}
+@font-face{font-family:Rakam;font-weight:800;font-display:swap;src:url(rakam-ek.woff2) format("woff2");unicode-range:U+100-24F}
+:root{color-scheme:light dark;--zemin:#F4F6F1;--kutu:#fff;--cizgi:#DFE4DA;--yazi:#141A24;--soluk:#5C6472;--vurgu:#4F7C00;--vurguUstu:#fff;--bar:#CFE0AE;--iyi:#2F7D32;--kotu:#B3372A;--uyari:#8A5A00;--ag:#E6EAE1}
+@media (prefers-color-scheme:dark){:root{--zemin:#0B1020;--kutu:#141B2E;--cizgi:#253050;--yazi:#EEF2FA;--soluk:#98A3BC;--vurgu:#C8FF2E;--vurguUstu:#0B1020;--bar:#4A5E2A;--iyi:#7FD88A;--kotu:#FF9A8A;--uyari:#FFCB66;--ag:#222C48}}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;background:var(--zemin)}
+body{font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--yazi);background:var(--zemin);min-height:100dvh;-webkit-tap-highlight-color:transparent;overscroll-behavior-y:contain}
+button,input{font:inherit;color:inherit}
+button{touch-action:manipulation;cursor:pointer}
+:focus-visible{outline:3px solid var(--vurgu);outline-offset:2px}
+.soluk{color:var(--soluk);font-size:13px}
+#uyg{max-width:640px;margin:0 auto;padding:calc(10px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) calc(92px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-left))}
+.ust{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.ust img{border-radius:50%}
+.kim{flex:1;min-width:0}
+h1{font:800 27px/1 Rakam,system-ui,sans-serif;letter-spacing:.2px}
+.kim p{margin-top:3px}
+.yuvar{width:46px;height:46px;flex:none;display:grid;place-items:center;border-radius:50%;border:1px solid var(--cizgi);background:var(--kutu);font-size:26px;line-height:1;padding:0 0 2px}
+.yuvar:disabled{opacity:.3}
+#yenile{padding:0}
+#yenile.don svg{animation:don .8s linear infinite}
+@keyframes don{to{transform:rotate(360deg)}}
+.uyari{margin-bottom:12px;padding:10px 14px;border:1px solid var(--cizgi);border-radius:12px;background:var(--kutu);color:var(--uyari);font-size:14px}
+.canli{display:grid;grid-template-columns:1.35fr 1fr;border-radius:16px;background:var(--vurgu);color:var(--vurguUstu);overflow:hidden}
+.canli div{padding:12px 16px 13px}
+.canli div+div{border-left:1px solid color-mix(in srgb,var(--vurguUstu) 22%,transparent)}
+.canli b{display:block;font:800 clamp(34px,11vw,46px)/1 Rakam,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.canli span{font-size:13px}
+.gez{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:14px 0 12px}
+.gez h2{flex:1;text-align:center;font-size:16px;font-weight:650;line-height:1.3}
+.gez h2 small{display:block;font-size:13px;font-weight:500;color:var(--soluk)}
+.gez.tek{justify-content:center}
+.gez.tek .yuvar{display:none}
+.gez.tek h2{padding:12px 0}
+.kartlar{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kart,.kutu{background:var(--kutu);border:1px solid var(--cizgi);border-radius:16px;min-width:0}
+.kart{padding:12px 14px}
+.kart h3{font-size:13px;font-weight:500;color:var(--soluk)}
+.kart b{display:block;margin:4px 0 3px;font:800 clamp(29px,9vw,38px)/1 Rakam,system-ui,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kart p{font-size:12.5px;line-height:1.35;color:var(--soluk)}
+.iyi{color:var(--iyi);font-weight:650}.kotu{color:var(--kotu);font-weight:650}
+.kutu{padding:14px;margin-top:10px}
+.kutu h3{font-size:16px;font-weight:650;margin-bottom:10px}
+.kutu>.soluk{margin-top:10px}
+#grafik{position:relative;min-height:210px;touch-action:pan-y}
+#grafik svg{display:block;width:100%;height:auto;overflow:visible}
+#grafik text{font:600 12px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:var(--soluk);font-variant-numeric:tabular-nums}
+#grafik text.on{fill:var(--yazi)}
+.balon{position:absolute;pointer-events:none;white-space:nowrap;background:var(--yazi);color:var(--zemin);border-radius:9px;padding:5px 10px;font-size:13px;line-height:1.35}
+.balon b{display:block}
+ol{list-style:none;padding:0;display:grid;gap:14px}
+ol a{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:baseline;color:inherit;text-decoration:none}
+ol strong{font-weight:550;overflow-wrap:anywhere}
+ol em{font:800 21px/1.1 Rakam,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+ol small{grid-column:1/-1;color:var(--soluk);font-size:12.5px}
+ol i{grid-column:1/-1;height:7px;margin-top:3px;border-radius:4px;background:var(--ag);overflow:hidden}
+ol i span{display:block;height:100%;border-radius:4px;background:var(--vurgu)}
+.dip{margin-top:14px}
+.dip button{display:block;min-height:40px;border:0;background:none;padding:6px 0;text-decoration:underline;color:var(--soluk);font-size:13px}
+.alt{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);max-width:640px;margin:0 auto;padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:var(--kutu);border-top:1px solid var(--cizgi)}
+.alt button{display:grid;justify-items:center;gap:2px;min-height:54px;padding:6px 2px;border:0;border-radius:14px;background:none;color:var(--soluk);font-size:12.5px;font-weight:600}
+.alt svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.alt button[aria-current=true]{color:var(--yazi);background:color-mix(in srgb,var(--vurgu) 22%,transparent)}
+.kilit{min-height:100dvh;display:grid;place-items:center;padding:24px}
+.kilit form{width:min(340px,100%);display:grid;gap:12px;text-align:center;justify-items:center}
+.kilit img{border-radius:50%}
+.kilit h1{font-size:34px;margin-bottom:10px}
+.kilit label{font-weight:600}
+.kilit input:not([type=checkbox]){width:100%;height:54px;text-align:center;font-size:20px;letter-spacing:1px;border:1px solid var(--cizgi);border-radius:14px;background:var(--kutu)}
+.kilit .goster{font-weight:400;font-size:14px;color:var(--soluk);display:flex;gap:8px;align-items:center;min-height:32px}
+.kilit .goster input{width:20px;height:20px;accent-color:var(--vurgu)}
+.kilit button{width:100%;height:54px;border:0;border-radius:14px;background:var(--vurgu);color:var(--vurguUstu);font-weight:700}
+.kilit button:disabled{opacity:.6}
+#kilitNot{color:var(--kotu);min-height:1.45em;font-size:14px}
+@media (prefers-reduced-motion:reduce){#yenile.don svg{animation-duration:2.4s}}

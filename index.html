@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Derin Markaj · Kanal Paneli</title>
+<meta name="description" content="Derin Markaj kanal paneli">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0B1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4F6F1" media="(prefers-color-scheme: light)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Derin Markaj">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://docs.google.com https://*.googleusercontent.com; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="simge-192.png">
+<link rel="apple-touch-icon" href="simge-180.png">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main id="kilit" class="kilit" hidden>
+  <form id="kilitForm" autocomplete="off">
+    <img src="simge-192.png" alt="" width="84" height="84">
+    <h1>Derin Markaj</h1>
+    <label for="sifre">Panel şifresi</label>
+    <input id="sifre" type="password" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="0000-0000-0000">
+    <label class="goster"><input id="goster" type="checkbox"> Şifreyi göster</label>
+    <button id="gir" type="submit">Paneli aç</button>
+    <p id="kilitNot" role="alert"></p>
+    <p class="soluk">Şifre, Google'daki “Derin Markaj Kanal Verisi” tablosunun Sifre sayfasında. Bu telefonda bir kez girmen yeterli.</p>
+  </form>
+</main>
+
+<div id="uyg" hidden>
+  <header class="ust">
+    <img src="simge-192.png" alt="" width="44" height="44">
+    <div class="kim"><h1>Derin Markaj</h1><p id="guncel" class="soluk">—</p></div>
+    <button id="yenile" class="yuvar" type="button" aria-label="Yenile"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.2M20 4.5V11h-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </header>
+  <p id="uyari" class="uyari" role="status" hidden></p>
+  <main>
+    <section class="canli" aria-label="Şu anki durum">
+      <div><b id="s48">—</b><span>son 48 saatte izlenme</span></div>
+      <div><b id="abone">—</b><span>toplam abone</span></div>
+    </section>
+    <div class="gez">
+      <button id="onceki" class="yuvar" type="button" aria-label="Önceki dönem">‹</button>
+      <h2 id="donemAdi" aria-live="polite">—</h2>
+      <button id="sonraki" class="yuvar" type="button" aria-label="Sonraki dönem">›</button>
+    </div>
+    <section class="kartlar" id="kartlar" aria-label="Özet sayılar"></section>
+    <section class="kutu"><h3 id="grafikBaslik"></h3><div id="grafik"></div><p id="grafikNot" class="soluk"></p></section>
+    <section class="kutu"><h3 id="listeBaslik"></h3><ol id="liste"></ol><p class="soluk">Videoların yanındaki sayı, bugüne kadarki toplam izlenmesi.</p></section>
+    <p class="dip soluk">Sayılar saatte bir yenilenir. YouTube'un günü Türkiye saatiyle <span id="gunBasi">11.00</span>'de başlar. “~” olan sayılar yaklaşıktır, kesin hâli 1–3 gün içinde gelir. <button id="cik" type="button">Bu telefondan şifreyi sil</button></p>
+  </main>
+  <nav class="alt" aria-label="Dönem seç">
+    <button type="button" data-tur="gun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V5M19 20v-9"/></svg>Günlük</button>
+    <button type="button" data-tur="hafta"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Haftalık</button>
+    <button type="button" data-tur="tum"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18l6-6 4 3 8-9M15 6h6v6"/></svg>Başından beri</button>
+  </nav>
+</div>
+<script src="uygulama.js" defer></script>
+</body>
+</html>
